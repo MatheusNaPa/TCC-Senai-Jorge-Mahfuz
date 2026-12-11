@@ -1,0 +1,159 @@
+header {
+    width: 100%;
+    padding: 1px 8%;
+    position: sticky;
+    top: 0;
+    background-color: #00004b;
+    z-index: 3;
+    box-sizing: border-box; /* Garante que o padding não afete a largura */
+}
+
+#navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box; /* Garante que o padding não afete a largura */
+}
+
+#btn-default1, #btn-default2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#btn-default1, #btn-default2 {
+    width: auto; /* Ajusta a largura dos botões de forma flexível */
+}
+
+#nav_logo {
+    font-size: 24px;
+    color: var(--color-primary-6);
+    position: relative;
+}
+
+#nav_list {
+    display: flex;
+    list-style: none;
+    gap: 48px;
+}
+
+.nav-item a {
+    text-decoration: none;
+    color: #faf7f7fb;
+    font-weight: 600;
+}
+
+/*.nav-item.active a {
+    color: var(--color-neutral-1);
+    border-bottom: 5px solid #e4e4e7;
+}*/
+
+#mobile_btn {   
+    display: none;
+    color: white;
+}
+
+#mobile_menu {
+    display: none;
+}
+
+/* Responsividade para telas de notebook */
+
+@media screen and (max-width: 1570px) {
+    #nav_list {
+        display: flex;
+        padding: 20px 8%;
+        text-align: space-between;
+        gap: 20px; /* Espaço entre os itens do menu */
+        flex-wrap: nowrap; /* Impede a quebra de linha */
+        align-items: center; /* Alinha os itens verticalmente */
+
+    }
+    
+    #nav_logo {
+        display:none;
+    }
+
+    #navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 8%;
+    }
+
+    #navbar .img {
+        margin-left: 100px; /* Espaçamento entre a imagem e o texto */
+    }
+
+    #nav_list li a {
+        white-space: nowrap; /* Impede quebra de linha */
+        gap: 30px;
+        justify-content: space-between;
+    }
+
+    #btn-default1 {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        white-space: nowrap; /* Impede quebra de linha */
+        padding: 10px 15px;
+        margin-left: 10px;
+        text-decoration: none;
+    }
+
+    #btn-default2 {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 15px;
+        margin-left: 10px;
+        text-decoration: none;
+    }
+ 
+    #btn-default1 a, #btn-default2 a {
+        color: white;
+        text-decoration: none;
+    }
+
+}
+
+
+/* Responsividade para telas de celular e tablets */
+
+@media screen and (max-width: 1170px) {
+    #nav_list,
+    #navbar .btn-default {
+        display: none;
+    }
+
+    #mobile_btn {
+        display: block;
+        border: none;
+        background-color: transparent;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+
+    #mobile_menu.active {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: #00004b;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    #mobile_nav_list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin: 12px 0px;
+    }
+
+    #mobile_nav_list .nav-item {
+        list-style: none;
+        text-align: center;
+    }
+}
+

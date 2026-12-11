@@ -1,0 +1,372 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+
+* {
+  margin: 10;
+  padding: 10;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 200vh;
+  background-color: #fa5012;
+  color: #333;
+  padding: 0px;
+}
+
+h1 {
+  font-weight: 600;
+  color: #272727;
+  margin: 10px;
+  font-size: 1.8rem;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+  }
+  
+  .navbar p {
+    margin: 0;
+    flex-grow: 1;
+    text-align: center;
+    white-space: nowrap; /* Garante que fique em uma linha */
+    padding: 0 20px; /* Espaçamento interno */
+  }
+  
+  .navbar button {
+    padding: 12px 50px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: #fff;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    white-space: nowrap; /* Garante que o texto do botão não quebre */
+  }
+  
+  .navbar button.index {
+    margin-right: 20px; /* Espaço entre Index e o texto */
+  }
+  
+  .navbar button.logout {
+    margin-left: 20px; /* Espaço entre o texto e Logout */
+  }
+
+  .nav-left, .nav-right {
+    flex: 0 0 auto;
+  }
+  
+  .nav-center {
+    flex: 1;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding:  20px;
+  }
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  max-width: 1000px;
+  margin-bottom: 20px;
+}
+
+nav .index {
+  margin-right: auto;
+}
+
+nav .logout {
+  margin-left: auto;
+}
+
+nav button {
+  padding: 12px 20px;
+  font-size: 14px;
+  border-radius: 100px;
+  border: none;
+  background-color: #ff6347;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+nav button:hover {
+  background-color: #ff6347;
+  color: white;
+}
+
+.filtro-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 800px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.filter-group-row {
+  display: flex;
+  gap: 20px; /* espaçamento entre os blocos */
+  align-items: flex-end; /* alinha verticalmente */
+  margin-bottom: 15px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.filtro {
+  flex: 1;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+label {
+  font-weight: 500;
+  color: #404044;
+  font-size: 14px;
+  margin-bottom: 6px;
+  display: block;
+}
+
+select,
+button {
+  padding: 12px 20px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: none;
+  background-color: #fff;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 10px;
+}
+
+button {
+  background-color: #ff4500;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 48%;
+}
+
+button:hover {
+  background-color: #ff6347;
+}
+
+.table-container {
+  width: 95%;
+  max-width: 1100px;
+  overflow-x: auto;
+  background: #ff6347;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table th,
+table td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+table th {
+  background-color: #ff4500;
+  color: white;
+  text-transform: uppercase;
+}
+
+table tr:hover {
+  background-color: #f2f2f2;
+}
+
+table td a {
+  color: #ff4500;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+table td a:hover {
+  color: #ff6347;
+  text-decoration: underline;
+}
+
+button[type="button"] {
+  background-color: white;
+  color: #ff6347;
+  box-shadow: none;
+}
+
+button[type="button"]:hover {
+  background-color: #ff6347;
+  color: white;
+}
+
+/* Adicione isto ao seu arquivo CSS (style_pagina_adm2.css) */
+#limpar-filtros {
+  background-color: white !important;
+  color: #ff4500 !important;
+  font-weight: 500;
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: auto; /* Remove a largura fixa de 48% (herdada de outras regras) */
+  margin: 0; /* Remove margens indesejadas */
+}
+
+#limpar-filtros:hover {
+  background-color: #ff6347 !important;
+}
+
+p {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 10px;
+  color: #272727;
+}
+.filter-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .filters {
+    display: flex;
+    justify-content: center;
+    gap: 40px; /* espaço entre os filtros */
+    flex-wrap: wrap;
+  }
+  
+  .filter-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .filter-buttons {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .filter-buttons button {
+    background-color: white;
+    color: #ff5722;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+.filtro-container .filter-buttons {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.filtro-container .filter-buttons button {
+  width: 48%;
+  background-color: #ff4500;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  padding: 12px 20px;
+}
+
+.filtro-container .filter-buttons button:hover {
+  background-color: #ff6347;
+}
+
+.filtros-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .filtros {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+    flex-wrap: wrap; /* opcional: quebra em telas menores */
+    justify-content: center;
+  }
+  
+  .filtro {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .filtro label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  select {
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    width: 200px;
+  }
+  
+  .botoes {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .botoes button {
+    background-color: white;
+    color: #ff5722;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+@media screen and (max-width: 768px) {
+  .table-container {
+    width: 100%;
+    overflow-x: scroll;
+  }
+  .filtro-container {
+    flex-direction: column;
+  }
+  table {
+    font-size: 12px;
+  }
+}

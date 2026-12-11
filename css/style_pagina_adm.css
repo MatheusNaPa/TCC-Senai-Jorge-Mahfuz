@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #FF4500;
+    color: #333;
+    padding: 20px;
+}
+
+h1 {
+    font-weight: 600;
+    color: #272727;
+    margin: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1000px;
+    margin-bottom: 20px;
+}
+
+/* Ajuste para o botão Index à esquerda e o botão Logout à direita */
+nav .index {
+    margin-right: auto;  /* Alinha o botão Index à esquerda */
+}
+
+nav .logout {
+    margin-left: auto; /* Alinha o botão Logout à direita */
+}
+
+nav button {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: none;
+    background-color: #fff;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+nav button:hover {
+    background-color: #FF6347;
+    color: white;
+}
+
+.filtro-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: #f6f8ff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 800px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.filtro {
+    flex: 1;
+    margin-right: 10px;
+}
+
+label {
+    font-weight: 500;
+    color: #404044;
+    font-size: 14px;
+}
+
+select, button {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: none;
+    background-color: #fff;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+button {
+    background-color: #FF4500;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #FF6347;
+}
+
+.table-container {
+    width: 95%;
+    max-width: 1100px;
+    overflow-x: auto;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    border: 2px solid #FF4500;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background-color: #FF4500;
+    color: white;
+    text-transform: uppercase;
+}
+
+table tr:hover {
+    background-color: #f2f2f2;
+}
+
+table td a {
+    color: #FF4500;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+table td a:hover {
+    color: #FF6347;
+    text-decoration: underline;
+}
+
+button[type="button"] {
+    background-color: #f6f8ff;
+    color: #FF4500;
+    box-shadow: none;
+}
+
+button[type="button"]:hover {
+    background-color: #FF6347;
+    color: white;
+}
+
+button[type="index"]{
+    vertical-align: 0%;
+}
+
+p {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 10px;
+    color: #272727;
+}
+
+/* Estilo para os botões de filtro (Aplicar e Limpar filtros) */
+.filtro-container .filter-buttons {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.filtro-container .filter-buttons button {
+    width: 48%;  /* Definindo largura para os botões se alinharem */
+    margin-top: 10px;
+    background-color: #FF4500;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    padding: 10px;
+}
+
+.filtro-container .filter-buttons button:hover {
+    background-color: #FF6347;
+}
+
+/* Responsividade */
+@media screen and (max-width: 768px) {
+    .table-container {
+        width: 100%;
+        overflow-x: scroll;
+    }
+    .filtro-container {
+        flex-direction: column;
+    }
+    table {
+        font-size: 12px;
+    }
+}

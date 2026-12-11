@@ -1,0 +1,21 @@
+{
+    "name": "birla/birlacar",
+    "description": "BirlaCar - plataforma de servicos automotivos desenvolvida como projeto integrador/TCC no SENAI Jorge Mahfuz",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "ext-mysqli": "*",
+        "mpdf/qrcode": "^1.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
